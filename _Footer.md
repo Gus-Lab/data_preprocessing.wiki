@@ -1,1 +1,0 @@
-[DPABI](http://rfmri.org/dpabi) - [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/) - [SPM](https://www.fil.ion.ucl.ac.uk/spm/software/spm12/) - [FreeSurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/Tutorials)

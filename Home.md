@@ -69,13 +69,13 @@ Statistical Parametric Mapping refers to the construction and assessment of spat
 
 The SPM software package has been designed for the analysis of brain imaging data sequences. The sequences can be a series of images from different cohorts, or time-series from the same subject. The current release is designed for the analysis of fMRI, PET, SPECT, EEG and MEG.
 
-## [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/)
-
-FSL is a comprehensive library of analysis tools for FMRI, MRI and DTI brain imaging data.
-
 ## [DPABI](http://rfmri.org/dpabi)
 
 A toolbox for Data Processing & Analysis for Brain Imaging
+
+## [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/)
+
+FSL is a comprehensive library of analysis tools for FMRI, MRI and DTI brain imaging data.
 
 ## [FreeSurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/Tutorials)
 

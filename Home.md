@@ -1,5 +1,3 @@
-# Wiki Index  <!-- omit in toc --> 
-
 - [Structural data](#structural-data)
   - [Introduction](#introduction)
   - [Processing](#processing)

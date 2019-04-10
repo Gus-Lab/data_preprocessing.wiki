@@ -35,3 +35,7 @@ Using spm12 and dparsf to preprocess.
 **5.Smooth**: use a Gaussian kernel with Full-width at Half Maximum (FWHM) equaling to 4 mm.  
 **6.ALFF and fALFF**: inhibiting the energy of physiologically meaningless brain regions.  
 **7.Filter**: 0.01-0.1Hz,reduce the influence of low-frequency drift and the high-frequency physiological noise.  
+
+### DPARSF Parameters
+
+![DPARSF](images/DPARSF.PNG)

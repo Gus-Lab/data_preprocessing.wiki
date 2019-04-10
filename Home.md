@@ -1,4 +1,4 @@
-# structure data
+# structural data
 HCP data was used a multi shell diffusion scheme, and b-values were 1000, 2000 and 2995 s/mm2. The inplane resolution was 1.25mm. The slice thickness was 1.25 mm.  
 ###  1.load data
 We used dsi_studio for preprocessing.  

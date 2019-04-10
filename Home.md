@@ -34,6 +34,7 @@ In the fiber tracking step, fiber count was 100000, fiber turning angle threshol
 ## Introduction
 
 Data is stored on the server 57/data/preproc/. There are five situations of each subjects. BOLD data is included in situation/Results/ROISignals_FunImgRSDCF/ROISignals_subject_id_TASK_RL.txt.  
+
 **RS**: Rest.  
 **EMOTION**: Match two facial expressions, or two shapes.  
 **GAMBLING**: Guess the number on the card(1-9), guess if it's greater than 5. Win 1 dollar or loss 0.5 dollar.  

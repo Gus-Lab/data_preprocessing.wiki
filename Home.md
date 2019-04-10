@@ -27,3 +27,11 @@ Data is stored on the server 57/data/preproc/. There are five situations of each
 **LANGUAGE**: Story task: Listen 5-9 sentences from Aesop's Fables, then select the theme (2 choose 1). Math task: Auditory experiment, addition or subtraction(2 choose 1).  
 **WM**: Working memory: 0-back task and 2-back task.
 ## Processing
+Using spm12 and dparsf to preprocess.  
+**1.Realign**: head motion correction.  
+**2.Detrend**: remove the  constant, linear and quadratic trend from these functional images.  
+**3.Regress** out nuisance covariance: remove the nuisance covariates by using friston 24 parameters nuisance regressors including white matter signal, cerebrospinal fluid signal and Global mean signal, polynomial trend is 1.  
+**4.Normalization**: normalize with default mask.  
+**5.Smooth**: use a Gaussian kernel with Full-width at Half Maximum (FWHM) equaling to 4 mm.  
+**6.ALFF and fALFF**: inhibiting the energy of physiologically meaningless brain regions.  
+**7.Filter**: 0.01-0.1Hz,reduce the influence of low-frequency drift and the high-frequency physiological noise.  

@@ -61,14 +61,14 @@ Using SPM12 and DPARSF to preprocess.
 # More about image processing
 
 ## Modify image resolution
-Whole brain image can be also modified by using fsl, freesurfer and nilearn. However, here we recommend using dsi_studio, which can deal with partial image. follow these steps: 
+Whole brain image can be modified by using fsl, freesurfer and nilearn. However, here we suggest using dsi_studio, which can also deal with partial image. follow these steps: 
 1. click the Tools-> O4.View Images 
 2. choose the image or altlas you want. 
 3. In the menu bar, you can find the Resize-> Make Isotropic 
 4. change the resolution you want.
 
 ## Making the altlas
-It's very easy to make a new altas with dsi_studio. First, you should open a fib file. Then you can get the ROIs from the different altlas, delete the ROIs you don't want. Finally, click save all regions to save them to a nifti file. 
+It's very easy to make a new altas with dsi_studio. First, you should open a fib file. Then you can get the ROIs from the different altlas, delete the ROIs you don't want. Finally, click save all regions to save them in a nifti file. 
 
 # Software link
 

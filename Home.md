@@ -18,6 +18,7 @@ HCP data was used a multi shell diffusion scheme, and b-values were 1000, 2000 a
 
 We used dsi_studio for preprocessing. Load the /preproc/subject_id_3T_Diffusion_preproc/subject_id/T1w/Diffusion/data.nii.gz  
 `dsi_studio --action=src --source= data.nii.gz --output = /data.nii.src.gz`  
+**Please download the latest dsi_studio to run the quality control step: QC1: SRC files Quality Control.**
 
 ### 2.reconstruction   
 
@@ -57,11 +58,23 @@ Using SPM12 and DPARSF to preprocess.
 
 ![DPARSF](images/DPARSF.PNG)
 
+# More about image processing
+
+## Modify image resolution
+Whole brain image can be also modified by using fsl, freesurfer and nilearn. However, here we recommend using dsi_studio, which can deal with partial image. follow these steps: 
+1. click the Tools-> O4.View Images 
+2. choose the image or altlas you want. 
+3. In the menu bar, you can find the Resize-> Make Isotropic 
+4. change the resolution you want.
+
+## Making the altlas
+It's very easy to make a new altas with dsi_studio. First, you should open a fib file. Then you can get the ROIs from the different altlas, delete the ROIs you don't want. Finally, click save all regions to save them to a nifti file. 
+
 # Software link
 
 ## [DSI Studio](http://dsi-studio.labsolver.org/)
 
-DSI Studio is an open-source diffusion MRI analysis tool that maps brain connections and correlates findings with neuropsychological disorders. It is a collective implementation of several methods, including DTI, QBI, DSI, generalized q-sampling imaging, q-space diffeomorphic reconstruction, diffusion MRI connectometry, and generalized deterministic fiber tracking. 
+DSI Studio is an open-source diffusion MRI analysis tool that maps brain connections and correlates findings with neuropsychological disorders. It is a collective implementation of several methods, including DTI, QBI, DSI, generalized q-sampling imaging, q-space diffeomorphic reconstruction, diffusion MRI connectometry, and generalized deterministic fiber tracking. Please click [here](http://dsi-studio.labsolver.org/dsi-studio-download/compile-dsi-studio-on-windows-mac-linux) for installation help reference.
 
 ## [SPM](https://www.fil.ion.ucl.ac.uk/spm/software/spm12/)
 
